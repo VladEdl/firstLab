@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form</title>
+</head>
+<body bgcolor="#f0f8ff">
+
+<h2 align="center">Реєстрація учасника конференції</h2>
+<p align="center">Використання всіх елементів форми</p>
+<hr>
+
+<form action="success.html" target="_blank" method="get">
+
+    <p><b>ПІБ:</b><br>
+        <input type="text" name="fullname" size="40" maxlength="50" value="Єдленко Владислав"></p>
+
+    <p><b>Придумайте пароль:</b><br>
+        <input type="password" name="pass" size="20" maxlength="15"></p>
+
+    <p><b>Рівень освіти:</b><br>
+        <input type="radio" name="edu" value="bachelor" checked> Бакалавр<br>
+        <input type="radio" name="edu" value="master"> Магістр<br>
+        <input type="radio" name="edu" value="phd"> Аспірант</p>
+
+    <p><b>Секції, які вас цікавлять:</b><br>
+        <input type="checkbox" name="section" value="web" checked> Web-технології<br>
+        <input type="checkbox" name="section" value="ai"> Штучний інтелект<br>
+        <input type="checkbox" name="section" value="design"> Дизайн інтерфейсів</p>
+
+    <p><b>Місто проживання:</b><br>
+        <select name="city" size="1">
+            <option value="poltava" selected>Полтава</option>
+            <option value="kyiv">Київ</option>
+            <option value="kharkiv">Харків</option>
+            <option value="lviv">Львів</option>
+        </select></p>
+
+    <p><b>Завантажити тези доповіді:</b><br>
+        <input type="file" name="doc_file" size="30"></p>
+
+    <p><b>Коротко про себе:</b><br>
+        <textarea name="about" rows="4" cols="50">Студент групи 305-ТН...</textarea></p>
+
+    <hr>
+
+    <input type="button" value="Перевірити дату" onclick="alert(Date());">
+    &nbsp;&nbsp;
+    <input type="reset" value="Очистити форму">
+    &nbsp;&nbsp;
+    <input type="submit" value="Зареєструватися">
+
+</form>
+
+</body>
+</html>
